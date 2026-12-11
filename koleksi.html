@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Katalog Buku | Perpustakaan Digital</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">Perpustakaan Digital.</div>
+      <nav>
+        <a href="index.html">Beranda</a>
+        <a href="tentang.html">Tentang Kami</a>
+        <a class="active" href="koleksi.html">Koleksi</a>
+        <a href="kategori.html">Kategori</a>
+        <a href="kontak.html">Kontak</a>
+      </nav>
+    </header>
+
+    <section class="container">
+      <h1 class="section-title">Katalog Buku Digital</h1>
+      <p class="section-desc">
+        Telusuri informasi koleksi buku berdasarkan judul, pengarang, atau ISBN.
+      </p>
+
+      <div class="catalog-search">
+        <input
+          type="text"
+          id="catalogSearch"
+          placeholder="Cari judul, pengarang, atau ISBN..."
+        />
+      </div>
+
+      <div class="catalog-info">
+        <span id="bookCount">Menampilkan koleksi buku</span>
+        <select id="categoryFilter">
+          <option value="Semua">Semua Kategori</option>
+          <option value="Novel">Novel</option>
+          <option value="Misteri">Misteri</option>
+        </select>
+      </div>
+
+      <div class="catalog-grid" id="catalogGrid"></div>
+
+      <p id="catalogEmpty" class="empty-message">Buku tidak ditemukan.</p>
+    </section>
+
+    <!-- JENDELA DETAIL BUKU -->
+    <div class="catalog-modal" id="catalogModal">
+      <div class="catalog-detail">
+        <button class="catalog-close" onclick="closeCatalogDetail()">×</button>
+        <div id="catalogDetailContent"></div>
+      </div>
+    </div>
+
+    <footer>
+      <p>© 2026 Perpustakaan Digital. Semua Hak Dilindungi.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beranda - Perpustakaan Digital</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">Perpustakaan Digital.</div>
+      <nav>
+        <a class="active" href="index.html">Beranda</a>
+        <a href="tentang.html">Tentang Kami</a>
+        <a href="koleksi.html">Koleksi</a>
+        <a href="kategori.html">Kategori</a>
+        <a href="kontak.html">Kontak</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Mari Kunjungi Perpustakaan Digital</h1>
+        <p>
+          Temukan berbagai koleksi buku digital untuk menambah wawasan,
+          pengetahuan, dan pengalaman membaca.
+        </p>
+        <a href="koleksi.html" class="btn">Jelajahi Koleksi</a>
+      </div>
+    </section>
+
+    <section class="container">
+      <h2 class="section-title">Selamat Datang!</h2>
+      <p class="section-desc">
+        Satu tempat untuk menemukan berbagai bacaan menarik.
+      </p>
+
+      <div class="info-grid">
+        <div class="info-card">
+          <h3>📚 Koleksi Buku</h3>
+          <p>Jelajahi beragam koleksi buku digital dari berbagai kategori.</p>
+        </div>
+
+        <div class="info-card">
+          <h3>🔎 Pencarian Buku</h3>
+          <p>Temukan buku berdasarkan judul, penulis, atau kategori.</p>
+        </div>
+
+        <div class="info-card">
+          <h3>⭐ Rekomendasi</h3>
+          <p>Temukan pilihan bacaan yang menarik untuk dijelajahi.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <h2 class="section-title">Rekomendasi Buku</h2>
+      <p class="section-desc">Beberapa koleksi pilihan untuk kamu.</p>
+
+      <div class="book-container" id="recommendation-list"></div>
+
+      <p style="text-align: center; margin-top: 25px">
+        <a href="koleksi.html" class="btn">Lihat Semua Koleksi</a>
+      </p>
+    </section>
+
+    <div class="modal" id="book-modal">
+      <div class="modal-content">
+        <button class="close-modal" onclick="closeBookModal()">×</button>
+        <div id="book-detail"></div>
+      </div>
+    </div>
+
+    <footer>
+      <p>© 2026 Perpustakaan Digital. Semua Hak Dilindungi.</p>
+      <p><a href="kontak.html">Hubungi Kami</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

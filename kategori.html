@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kategori - Perpustakaan Digital</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">Perpustakaan Digital.</div>
+      <nav>
+        <a href="index.html">Beranda</a>
+        <a href="tentang.html">Tentang Kami</a>
+        <a href="koleksi.html">Koleksi</a>
+        <a class="active" href="kategori.html">Kategori</a>
+        <a href="kontak.html">Kontak</a>
+      </nav>
+    </header>
+
+    <section class="container">
+      <h1 class="section-title">Kategori Buku</h1>
+      <p class="section-desc">
+        Pilih kategori untuk menemukan bacaan yang kamu inginkan.
+      </p>
+
+      <div class="filter-buttons">
+        <button
+          class="selected"
+          data-category="Semua"
+          onclick="filterBooks('Semua')"
+        >
+          Semua
+        </button>
+
+        <button data-category="Novel" onclick="filterBooks('Novel')">
+          Novel
+        </button>
+
+        <button data-category="Misteri" onclick="filterBooks('Misteri')">
+          Misteri
+        </button>
+      </div>
+
+      <div class="book-container" id="book-list"></div>
+
+      <p class="empty-message" id="empty-message">
+        Belum ada buku dalam kategori ini.
+      </p>
+    </section>
+
+    <div class="modal" id="book-modal">
+      <div class="modal-content">
+        <button class="close-modal" onclick="closeBookModal()">×</button>
+        <div id="book-detail"></div>
+      </div>
+    </div>
+
+    <footer>
+      <p>© 2026 Perpustakaan Digital. Semua Hak Dilindungi.</p>
+      <p><a href="kontak.html">Hubungi Kami</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

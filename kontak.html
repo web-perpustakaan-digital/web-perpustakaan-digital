@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kontak - Perpustakaan Digital</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">Perpustakaan Digital.</div>
+      <nav>
+        <a href="index.html">Beranda</a>
+        <a href="tentang.html">Tentang Kami</a>
+        <a href="koleksi.html">Koleksi</a>
+        <a href="kategori.html">Kategori</a>
+        <a class="active" href="kontak.html">Kontak</a>
+      </nav>
+    </header>
+
+    <section class="container">
+      <h1 class="section-title">Hubungi Kami</h1>
+      <p class="section-desc">
+        Silakan sampaikan pertanyaan, saran, atau masukan.
+      </p>
+
+      <div class="info-grid" style="margin-bottom: 25px">
+        <div class="info-card">
+          <h3>📍 Alamat</h3>
+          <p>Jl.---</p>
+        </div>
+
+        <div class="info-card">
+          <h3>✉️ Email</h3>
+          <p>perpustakaandigital@email.com</p>
+        </div>
+
+        <div class="info-card">
+          <h3>📞 Telepon</h3>
+          <p>08xxxxxxxxxx</p>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contact-form">
+        <h2>Kirim Pesan</h2>
+
+        <label for="nama">Nama</label>
+        <input
+          type="text"
+          id="nama"
+          placeholder="Masukkan nama kamu"
+          required
+        />
+
+        <label for="email">Email</label>
+        <input
+          type="email"
+          id="email"
+          placeholder="Masukkan email kamu"
+          required
+        />
+
+        <label for="pesan">Pesan</label>
+        <textarea
+          id="pesan"
+          placeholder="Tuliskan pesan kamu..."
+          required
+        ></textarea>
+
+        <button type="submit" class="btn" style="margin-top: 15px">
+          Kirim Pesan
+        </button>
+      </form>
+    </section>
+
+    <footer>
+      <p>© 2026 Perpustakaan Digital. Semua Hak Dilindungi.</p>
+      <p><a href="index.html">Kembali ke Beranda</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
